@@ -1,28 +1,43 @@
-[English](https://github.com/YSL-RyuDo/YSL-RyuDo/blob/main/README.md) · [한국어](https://github.com/YSL-RyuDo/YSL-RyuDo/blob/main/README.ko.md) · **日本語**
+[![Young-Sang Lee — C++ Game Servers / Unity](https://raw.githubusercontent.com/YSL-RyuDo/YSL-RyuDo/main/assets/multiplayer.svg)](https://ysl-ryudo.github.io/ja/)
 
-# イ・ヨンサン
+[English](https://github.com/YSL-RyuDo/YSL-RyuDo/blob/main/README.md) · [한국어](https://github.com/YSL-RyuDo/YSL-RyuDo/blob/main/README.ko.md) · **日本語**　 • 　[ポートフォリオ](https://ysl-ryudo.github.io/ja/) · [履歴書](https://ysl-ryudo.github.io/ja/resume/) · [YouTube](https://www.youtube.com/@%EC%9D%B4%EC%98%81%EC%83%81-e1q)
 
-C++でサーバーを、Unityでクライアントを開発しています。弘益大学校大学院ゲーム学科の修士課程に在籍し、[GCT Lab](https://www.gctlab-hongik.ac.kr/)で研究しています。
-
-[ポートフォリオ](https://ysl-ryudo.github.io/ja/) · [履歴書](https://ysl-ryudo.github.io/ja/resume/) · [YouTube](https://www.youtube.com/@%EC%9D%B4%EC%98%81%EC%83%81-e1q)
-
-<table>
-<tr>
-<td width="50%"><a href="https://ysl-ryudo.github.io/ja/work/vector/"><img width="410" src="https://ysl-ryudo.github.io/assets/gameplay/vais-practice.webp" alt="CodeName VAISの射撃訓練場"></a><br><strong>CodeName VAIS</strong> · 射撃訓練場</td>
-<td width="50%"><a href="https://ysl-ryudo.github.io/ja/work/bnb/"><img width="410" src="https://ysl-ryudo.github.io/assets/gameplay/slapsquad-combat.webp" alt="Slap Squadの対戦画面"></a><br><strong>Slap Squad</strong> · 対戦画面</td>
-</tr>
-</table>
+C++でゲームサーバーを、Unityでクライアントを開発しているイ・ヨンサンです。弘益大学校大学院ゲーム学科の修士課程に在籍し、[GCT Lab](https://www.gctlab-hongik.ac.kr/)で研究しています。
 
 ## マルチプレイヤーゲーム
 
-CodeName VAISでは6人対戦の途中で1人の接続を切り、復帰後にID、体力、位置、ほかの5人とラウンドの状態を確認しました。[再接続の実装](https://github.com/YSL-RyuDo/ProjectVectorServerPublic/blob/main/ProjectVectorServer/ProjectVectorServer/ReconnectService.inl) · [結合テスト](https://github.com/YSL-RyuDo/ProjectVectorServerPublic/blob/main/Tests/ReconnectIntegration.py)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ysl-ryudo.github.io/ja/work/vector/"><img src="https://ysl-ryudo.github.io/assets/gameplay/vais-practice.webp" alt="CodeName VAIS gameplay" width="100%"></a>
+<br><strong><a href="https://github.com/YSL-RyuDo/CodeNameVAIS">CodeName VAIS</a></strong><br>
+<a href="https://ysl-ryudo.github.io/ja/work/vector/#reconnect-stages">6人対戦での再接続とキャラクターの状態復元</a><br>
+<a href="https://github.com/YSL-RyuDo/ProjectVectorServerPublic">C++ サーバー</a> · <a href="https://github.com/YSL-RyuDo/projectVector">Unity クライアント</a> · <a href="https://www.youtube.com/watch?v=WqRBn-yWVdo">動画</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ysl-ryudo.github.io/ja/work/bnb/"><img src="https://ysl-ryudo.github.io/assets/gameplay/slapsquad-combat.webp" alt="Slap Squad gameplay" width="100%"></a>
+<br><strong><a href="https://github.com/YSL-RyuDo/SlapSquad">Slap Squad</a></strong><br>
+<a href="https://ysl-ryudo.github.io/ja/work/bnb/#confirmed-shop-ui">7種類の武器と購入結果を反映するショップ</a><br>
+<a href="https://github.com/YSL-RyuDo/SlapSquadServer">C++ サーバー</a> · <a href="https://github.com/YSL-RyuDo/SlapSquad">Unity クライアント</a> · <a href="https://www.youtube.com/watch?v=1LMGsY_qY_8">動画</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ysl-ryudo.github.io/ja/work/magicwar/"><img src="https://ysl-ryudo.github.io/assets/gameplay/arcana-deck.webp" alt="Arcana Duel spell deck" width="33%"><img src="https://ysl-ryudo.github.io/assets/gameplay/arcana-combat.webp" alt="Arcana Duel combat" width="33%"><img src="https://ysl-ryudo.github.io/assets/evidence/arcana-deck-after.webp" alt="Arcana Duel deck edit" width="33%"></a>
+<br><strong><a href="https://github.com/YSL-RyuDo/ArcanaDuel">Arcana Duel</a></strong><br>
+<a href="https://ysl-ryudo.github.io/ja/work/magicwar/#db-worker">魔法デッキの編成とDB処理専用のワーカー</a><br>
+<a href="https://github.com/YSL-RyuDo/ArcanaDuelServerPublic">C++ サーバー</a> · <a href="https://github.com/YSL-RyuDo/ArcanaDuelClient">Unity クライアント</a> · <a href="https://www.youtube.com/watch?v=MJo1y09kzd4">動画</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ysl-ryudo.github.io/ja/work/dumbguys/"><img src="https://ysl-ryudo.github.io/assets/gameplay/dumbguys-movement.webp" alt="DumbGuys gameplay" width="100%"></a>
+<br><strong><a href="https://github.com/YSL-RyuDo/DumbGuys">DumbGuys</a></strong><br>
+<a href="https://ysl-ryudo.github.io/ja/work/dumbguys/">2人が同じルームで試合を始めるまで</a><br>
+<a href="https://github.com/YSL-RyuDo/DumbGuysServerPublic">C++ サーバー</a> · <a href="https://github.com/YSL-RyuDo/DumbGuys">Unity クライアント</a> · <a href="https://www.youtube.com/watch?v=Z4tffAvRjJs">動画</a>
+</td>
+</tr>
+</table>
 
-| ゲーム | 開発ノート | コード |
-| --- | --- | --- |
-| [**CodeName VAIS**](https://github.com/YSL-RyuDo/CodeNameVAIS) | [6人対戦での再接続と状態復元](https://ysl-ryudo.github.io/ja/work/vector/#reconnect-stages) | [C++](https://github.com/YSL-RyuDo/ProjectVectorServerPublic) · [Unity](https://github.com/YSL-RyuDo/projectVector) |
-| [**Arcana Duel**](https://github.com/YSL-RyuDo/ArcanaDuel) | [DBロック中もPingとログアウトを処理する](https://ysl-ryudo.github.io/ja/work/magicwar/#db-worker) | [C++](https://github.com/YSL-RyuDo/ArcanaDuelServerPublic) · [Unity](https://github.com/YSL-RyuDo/ArcanaDuelClient) |
-| **Slap Squad** | [購入済みと表示するタイミング](https://ysl-ryudo.github.io/ja/work/bnb/#confirmed-shop-ui) | [C++](https://github.com/YSL-RyuDo/SlapSquadServer) · [Unity](https://github.com/YSL-RyuDo/SlapSquad) |
-| **DumbGuys** | [ロビーから対戦までのプレイヤー状態の同期](https://ysl-ryudo.github.io/ja/work/dumbguys/) | [C++](https://github.com/YSL-RyuDo/DumbGuysServerPublic) · [Unity](https://github.com/YSL-RyuDo/DumbGuys) |
+CodeName VAISでは6人対戦の途中で1人の接続を切り、復帰後にID、体力、位置、ほかの5人とラウンドの状態を確認しました。[再接続の実装](https://github.com/YSL-RyuDo/ProjectVectorServerPublic/blob/main/ProjectVectorServer/ProjectVectorServer/ReconnectService.inl) · [結合テスト](https://github.com/YSL-RyuDo/ProjectVectorServerPublic/blob/main/Tests/ReconnectIntegration.py)
 
 その他のプロジェクト　[DeathGuider](https://ysl-ryudo.github.io/ja/work/deathguider/) · [Cylinder](https://ysl-ryudo.github.io/ja/work/cylinder/) · [RE:BOUND](https://ysl-ryudo.github.io/ja/work/rebound/) · [Moonlit Hotel](https://ysl-ryudo.github.io/ja/work/moonlit/) · [PitchLab](https://ysl-ryudo.github.io/ja/work/pitchlab/)
 
@@ -36,7 +51,6 @@ Slap Squadのショップを作るとき、アイテムの価格を固定する�
 | [KSAVS 2026](https://github.com/YSL-RyuDo/KSAVS2026SoftwareProvenanceSurvey) | [ソフトウェア部品の出典を特定する5手法の比較](https://ysl-ryudo.github.io/ja/research/ksavs/) | [PDF](https://github.com/YSL-RyuDo/KSAVS2026SoftwareProvenanceSurvey/blob/main/paper/ksavs-2026-paper.pdf) · [スライド](https://github.com/YSL-RyuDo/KSAVS2026SoftwareProvenanceSurvey/blob/main/presentation/ksavs-2026-ko.pptx) |
 | [WISA 2026](https://github.com/YSL-RyuDo/WISA2026GameAssetVerification) | [C2PAと知覚ハッシュによるゲーム画像の検証](https://ysl-ryudo.github.io/ja/research/wisa/) | [PDF](https://github.com/YSL-RyuDo/WISA2026GameAssetVerification/blob/main/paper/WISA_2026_paper.pdf) · [ポスター](https://github.com/YSL-RyuDo/WISA2026GameAssetVerification/blob/main/paper/WISA_2026_poster.pdf) |
 | [CISC-W 2025](https://github.com/YSL-RyuDo/CISCW2025GameEconomy) | [Slap Squadの価格設定と消費パターン](https://ysl-ryudo.github.io/ja/research/cisc/) | [PDF](https://github.com/YSL-RyuDo/CISCW2025GameEconomy/blob/main/paper/cisc-w-2025-paper.pdf) · [ポスター](https://github.com/YSL-RyuDo/CISCW2025GameEconomy/blob/main/paper/cisc-w-2025-poster.pdf) |
-
 ## 勉強会と講演
 
 2025年はO2CUBEでC言語とコンピュータアーキテクチャの勉強会を担当しました。I2PとO2CUBEが共催した第1回I2P CONでは運営チームを率い、Slap Squadの価格実験について講演しました。
